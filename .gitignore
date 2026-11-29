@@ -1,0 +1,25 @@
+# Claude Code
+.claude/
+CLAUDE.md
+AGENTS.md
+
+# OpenSpec
+openspec/
+
+# CLion / IDE
+.idea/
+cmake-build-*/
+
+# Build outputs
+build/
+out/
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.out
+
+# Temporary files
+*.tmp
+*~

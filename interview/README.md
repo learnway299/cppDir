@@ -63,7 +63,11 @@ interview/
 │   │   ├── README.md
 │   │   ├── 01-history-and-versions.md
 │   │   └── ...
-│   └── cef/                 # CEF 框架考察 (12 个主题)
+│   ├── cef/                 # CEF 框架考察 (12 个主题)
+│   │   ├── README.md
+│   │   ├── 01-history-and-versions.md
+│   │   └── ...
+│   └── electron/            # Electron 框架考察 (11 个主题)
 │       ├── README.md
 │       ├── 01-history-and-versions.md
 │       └── ...
@@ -214,6 +218,14 @@ interview/
 | 进阶 | 05-08 | 窗口集成、JS 桥、IPC、离屏渲染 |
 | 深度 | 09-12 | 性能内存、安全沙箱、理论题、实战场景 |
 
+#### Electron 框架考察 (11 个主题)
+
+| 层级 | 主题 | 内容 |
+|------|------|------|
+| 基础 | 01-04 | 历史与主流版本特性、Chromium+Node 架构、Main/Renderer/preload、事件循环 |
+| 进阶 | 05-08 | IPC/contextBridge、安全模型、原生能力、构建打包 |
+| 深度 | 09-11 | 理论面试题、实战坑、性能优化 |
+
 ### 编程部分 (Coding)
 
 共 21 个分类，约 90+ 道经典面试题，每题包含：
@@ -319,6 +331,12 @@ interview/
 - [ ] CefApp/Client/Handler、JS↔C++ 桥与 IPC
 - [ ] 嵌窗排障、OSR、沙箱与升级策略
 
+#### Electron
+- [ ] Chromium+Node、Main/Renderer/preload 职责
+- [ ] 安全默认值、contextBridge、remote 弃用
+- [ ] IPC（invoke/handle）、事件循环与勿堵 Main
+- [ ] 与 Qt/CEF/Tauri 选型、打包体积、启动/内存优化
+
 #### 手写代码
 - [ ] LRU Cache、智能指针、线程池
 - [ ] 生产者消费者、读写锁
@@ -337,6 +355,7 @@ interview/
 
 ## 更新日志
 
+- 2026-11: 新增 Electron 框架考察模块 (11 个主题)
 - 2026-10: 新增 wxWidgets (11) 与 CEF (12) 框架考察模块
 - 2026-09: 新增 AI 编程考察模块 (9 个主题)
 - 2026-03: 新增 Duilib 框架模块 (12 个主题)
