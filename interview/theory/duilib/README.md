@@ -6,7 +6,7 @@ Duilib 是 Windows 平台下的轻量级 DirectUI 框架，采用"无句柄控�
 
 ---
 
-## 主题列表 (12 个主题)
+## 主题列表 (18 个主题)
 
 ### 基础层
 
@@ -34,6 +34,12 @@ Duilib 是 Windows 平台下的轻量级 DirectUI 框架，采用"无句柄控�
 | 10 | 10-performance.md | 性能优化 | 减少重绘、延迟布局、虚拟列表、内存优化 |
 | 11 | 11-thread-ui.md | 多线程与 UI 更新 | PostMessage 回主线程、异步加载、线程安全 |
 | 12 | 12-common-issues.md | 常见问题与调试 | 内存泄漏、控件查找、消息吞噬、DPI 适配 |
+| 13 | 13-history-and-forks.md | 版本与分支 | 原版、公司分支、与 SOUI 的边界 |
+| 14 | 14-native-hwnd.md | 原生子窗口 | CEditUI、RichEdit、滚动错位 |
+| 15 | 15-input-dragdrop.md | 输入法、光标与拖放 | IME 位置、OLE 拖放、UIPI |
+| 16 | 16-borderless-window.md | 无边框窗口 | 拖动缩放、阴影、菜单、托盘 |
+| 17 | 17-interview-qa.md | 面试题汇总 | 高频题与追问链 |
+| 18 | 18-practice-scenarios.md | 实战场景 | 列表卡顿、换肤闪、错位、线程崩溃 |
 
 ---
 
@@ -42,6 +48,7 @@ Duilib 是 Windows 平台下的轻量级 DirectUI 框架，采用"无句柄控�
 1. **入门**（01-05）：理解 Duilib 整体架构和核心机制
 2. **进阶**（06-09）：掌握渲染原理和自定义开发能力
 3. **深入**（10-12）：具备性能优化和问题排查能力
+4. **补充**（13-18）：分支差异、子 HWND、输入拖放、无边框窗口，以及考前题和场景
 
 ---
 
@@ -54,3 +61,6 @@ Duilib 是 Windows 平台下的轻量级 DirectUI 框架，采用"无句柄控�
 - 双缓冲绘制原理
 - 自定义控件的开发步骤
 - 大数据量列表的性能优化方案
+- 原版 Duilib、公司分支与 SOUI 的差别
+- CEditUI 子窗口为何存在、滚动后为何错位
+- 无边框窗口的 NCHITTEST、阴影和 UIPI 拖放

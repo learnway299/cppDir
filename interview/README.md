@@ -27,19 +27,24 @@ interview/
 │   │   ├── README.md
 │   │   ├── 01-process.md
 │   │   └── ...
-│   ├── network/             # 计算机网络 (10 + 8 主题)
+│   ├── network/             # 计算机网络（协议栈 + Web 协议 + 系统/跨平台网络库）
 │   │   ├── README.md
 │   │   ├── fundamentals/    # 协议栈基础 (10 个主题)
 │   │   │   ├── 01-network-model.md
 │   │   │   └── ...
-│   │   └── web-protocols-interview/  # HTTP/HTTPS/WebSocket 面试专项 (8 个主题)
-│   │       ├── 01-http-fundamentals.md
-│   │       └── ...
+│   │   ├── web-protocols-interview/  # HTTP/HTTPS/WebSocket 面试专项 (8 个主题)
+│   │   │   ├── 01-http-fundamentals.md
+│   │   │   └── ...
+│   │   ├── win-net/         # Windows：Winsock、WinHTTP（11）
+│   │   ├── mac-net/         # macOS：NSURLSession、Network.framework（9）
+│   │   ├── linux-net/       # Linux：POSIX Socket、epoll、TLS（8）
+│   │   ├── cross-platform-net/  # libcurl（9）、Asio/Beast、Qt Network
+│   │   └── net-library-common/  # 续传、取消、复用、排障（5）
 │   ├── graphics/            # 图形与视觉 (8 个主题)
 │   │   ├── README.md
 │   │   ├── 01-graphics-fundamentals.md
 │   │   └── ...
-│   ├── duilib/              # Duilib 框架知识 (12 个主题)
+│   ├── duilib/              # Duilib 框架知识 (18 个主题)
 │   │   ├── README.md
 │   │   ├── 01-architecture.md
 │   │   └── ...
@@ -119,13 +124,14 @@ interview/
 | 深度层 | 10 | 容器、样式主题、国际化、内部机制、现代C++集成、调试、绘图系统、Windows消息、动画系统、智能指针 |
 
 
-#### Duilib 框架知识 (12 个主题)
+#### Duilib 框架知识 (18 个主题)
 
 | 层级 | 主题数 | 内容 |
 |------|--------|------|
 | 基础层 | 5 | 架构概述、消息循环、XML布局、控件体系、事件通知 |
 | 进阶层 | 4 | 渲染机制、自定义控件、布局管理器、资源换肤 |
 | 深度层 | 3 | 性能优化、多线程UI更新、常见问题调试 |
+| 补充 | 6 | 版本分支、原生子窗口、输入与拖放、无边框窗口、面试题、实战场景 |
 
 #### 调试与问题排查 (10 个主题)
 
@@ -146,7 +152,7 @@ interview/
 | 同步与通信 | 同步原语、IPC/RPC 机制 |
 | 内核 | Linux 内核基础、CEF 容器进程模型 |
 
-#### 计算机网络 (10 + 8 个主题)
+#### 计算机网络
 
 | 子模块 | 主题 | 内容 |
 |--------|------|------|
@@ -154,6 +160,11 @@ interview/
 | fundamentals/ | 编程实践 | Socket 编程、网络安全、性能优化 |
 | fundamentals/ | 应用场景 | 浏览器导航流程、心跳保活机制 |
 | web-protocols-interview/ | Web 协议专项 | HTTP 版本演进、HTTPS/TLS、WebSocket、对比选型、面试 Q&A、用户环境排查 |
+| win-net/ | Windows 网络库 | Winsock、WinHTTP、WinINet、IOCP |
+| mac-net/ | macOS 网络库 | BSD Socket、NSURLSession、Network.framework |
+| linux-net/ | Linux 网络库 | POSIX Socket、epoll、OpenSSL / GnuTLS |
+| cross-platform-net/ | 跨平台网络库 | libcurl（概念到状态机，9 篇）、Asio/Beast、Qt Network |
+| net-library-common/ | 通用考察（5） | 断点下载、上传续传、取消与线程、连接复用、库层排障 |
 
 #### 图形与视觉 (8 个主题)
 
@@ -282,6 +293,7 @@ interview/
 - [ ] XML 布局解析与控件工厂
 - [ ] 双缓冲渲染与自定义控件开发
 - [ ] 虚拟列表性能优化
+- [ ] 分支与 SOUI 的差别、CEditUI 子窗口、无边框 NCHITTEST、UIPI 拖放
 
 #### 调试与系统
 - [ ] 崩溃捕获机制 (SEH/VEH/Mach Exception)
@@ -355,6 +367,10 @@ interview/
 
 ## 更新日志
 
+- 2026-12: Windows / macOS / Linux 原生网络库按概念、架构、状态机和校验级别写深
+- 2026-12: libcurl 单独成目录，按概念、架构、状态机、连接复用和校验级别写深（9 篇）
+- 2026-12: 网络库按机制拆深：Windows 11、macOS 9、Linux 8、跨平台 10；通用考察改为目录（续传、取消、复用、排障）
+- 2026-12: Duilib 补充版本分支、原生子窗口、输入拖放、无边框窗口与实战题（13–18）
 - 2026-11: 新增 Electron 框架考察模块 (11 个主题)
 - 2026-10: 新增 wxWidgets (11) 与 CEF (12) 框架考察模块
 - 2026-09: 新增 AI 编程考察模块 (9 个主题)
